@@ -14,7 +14,10 @@
 
 Le **Navigateur DepotOS** est un navigateur web gratuit pour Windows 10 et 11. Il bloque toutes les pubs, personne ne te suit, et il reste léger pour ton PC.
 
-Il utilise le moteur d'Edge déjà présent dans Windows (WebView2) : l'installateur fait **moins de 1 Mo**, et les correctifs de sécurité arrivent avec Windows Update.
+Il utilise le moteur d'Edge déjà présent dans Windows (WebView2) : l'installateur ne fait qu'**environ 2,5 Mo**, et les correctifs de sécurité arrivent avec Windows Update.
+
+> **13 langues :** français, anglais, espagnol, allemand, portugais, italien, néerlandais, polonais, turc, russe, arabe, japonais et chinois.
+> Le navigateur prend tout seul la langue de ton Windows, et tu peux la changer dans Réglages → apparence → langue.
 
 <p align="center">
   <img src="assets/screenshots/start-page.png" alt="Page d'accueil" width="100%">

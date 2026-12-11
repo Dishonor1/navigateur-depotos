@@ -7,6 +7,7 @@
   <a href="https://github.com/Dishonor1/navigateur-depotos/releases"><img src="https://img.shields.io/github/downloads/Dishonor1/navigateur-depotos/total?style=flat-square&label=downloads&color=e9e6df&labelColor=000000" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/windows-10%20%7C%2011-e9e6df?style=flat-square&labelColor=000000" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free-e9e6df?style=flat-square&labelColor=000000" alt="Free">
+  <img src="https://img.shields.io/badge/languages-13-e9e6df?style=flat-square&labelColor=000000" alt="13 languages">
 </p>
 
 <p align="center">
@@ -23,9 +24,10 @@
 
 **DepotOS Browser** is a free web browser for Windows 10 and 11. It blocks every ad, nobody follows you around, and it stays light on your PC.
 
-It runs on the Edge engine that is already inside Windows (WebView2), so the installer is **under 1 MB** and security fixes arrive with Windows Update.
+It runs on the Edge engine that is already inside Windows (WebView2), so the installer is only **about 2.5 MB** and security fixes arrive with Windows Update.
 
-> **Language:** the interface is in **French** for now. English is coming soon.
+> **13 languages:** English, Français, Español, Deutsch, Português, Italiano, Nederlands, Polski, Türkçe, Русский, العربية, 日本語, 中文.
+> The browser uses your Windows language automatically, and you can change it in Settings → appearance → language.
 
 <p align="center">
   <img src="assets/screenshots/start-page.png" alt="Start page" width="100%">
@@ -66,6 +68,7 @@ It runs on the Edge engine that is already inside Windows (WebView2), so the ins
 </p>
 
 ### Everything else
+- **13 languages**, picked automatically from Windows. Arabic reads right to left.
 - **Tabs on the side**, **tab groups** with names and colours.
 - **Side bar apps:** Discord, Spotify, WhatsApp, Deezer, YouTube Music, Telegram… or any site.
 - **Profiles** (personal, school, games…), each completely separate.

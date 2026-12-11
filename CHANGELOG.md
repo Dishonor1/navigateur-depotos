@@ -2,6 +2,15 @@
 
 Download any version from the [releases page](https://github.com/Dishonor1/navigateur-depotos/releases).
 
+## 2.1 — 13 languages
+- The browser now speaks **13 languages**: English, French, Spanish, German, Portuguese, Italian, Dutch, Polish, Turkish, Russian, Arabic, Japanese and Chinese.
+- It uses **your Windows language** automatically (English if Windows is in another language).
+- Change it in **Settings → appearance → language**, then restart: your tabs come back.
+- Everything is translated: menus, toolbar, settings, vault, welcome page, messages and the installer.
+- Dates, times and numbers are written the way each country writes them.
+- **Arabic reads right to left**, with the arrows flipped. Web addresses stay left to right.
+- The cookie banner refuser now understands the buttons in these languages too.
+
 ## 2.0.1
 - **New logo:** a dithered planet with its red orbit, drawn by hand for every size from 16 to 256 pixels.
 
