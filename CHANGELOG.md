@@ -2,6 +2,19 @@
 
 Download any version from the [releases page](https://github.com/Dishonor1/navigateur-depotos/releases).
 
+## 2.2 — Your start page links and the DepotOS inspector
+**Your own links on the start page**
+- Hover "your sites" and click **edit**: add a site (the "+" tile), remove it (the little cross), rename it or change its address (click it), move it (drag it). Up to 16 sites.
+- As soon as you change something, it's **your own list**: nothing gets added by itself. "Bring back the most visited" goes back to the automatic list.
+
+**The DepotOS inspector** (Ctrl+Shift+C, menu → DepotOS inspector, or right click → inspect)
+- A column on the right of the page, in the DepotOS look. Drag its edge to make it wider.
+- **Pick**: hover the page and every element lights up in your accent color; click to choose it and the HTML tree opens down to it.
+- **HTML tree** with colors: hover a line to see the element in the page, use the arrow keys to move around.
+- **Edit the HTML** of the chosen element and apply it (Ctrl+Enter), **copy** it, or **remove** it from the page. It only changes what you see, until the page reloads.
+- It follows the tab you're looking at. The browser's own pages (settings, vault…) can't be inspected, to protect your passwords.
+- F12 still opens Edge's full inspector.
+
 ## 2.1 — 13 languages
 - The browser now speaks **13 languages**: English, French, Spanish, German, Portuguese, Italian, Dutch, Polish, Turkish, Russian, Arabic, Japanese and Chinese.
 - It uses **your Windows language** automatically (English if Windows is in another language).

@@ -45,6 +45,7 @@ Il utilise le moteur d'Edge déjà présent dans Windows (WebView2) : l'installa
 - **Palette Ctrl + K**, onglets endormis puis libérés, nouvel onglet instantané, gestionnaire des tâches (Maj + Échap).
 
 **Et aussi**
+- **Tes liens sur l'accueil** : ajoute, enlève, renomme et range-les en les glissant. **Inspecteur DepotOS** (Ctrl+Maj+C) pour voir et modifier le HTML d'une page.
 - Onglets sur le côté, groupes d'onglets, applis dans la barre latérale (Discord, Spotify, WhatsApp…), **profils**, booster son jusqu'à 500 %, écran partagé, mode lecture, capture de la page entière, mode sombre forcé.
 
 ## L'installer

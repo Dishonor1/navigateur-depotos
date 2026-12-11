@@ -69,6 +69,8 @@ It runs on the Edge engine that is already inside Windows (WebView2), so the ins
 
 ### Everything else
 - **13 languages**, picked automatically from Windows. Arabic reads right to left.
+- **Your own links** on the start page: add, remove, rename and drag them into place.
+- **DepotOS inspector** (Ctrl+Shift+C): pick an element in the page, see and edit its HTML, in the DepotOS look.
 - **Tabs on the side**, **tab groups** with names and colours.
 - **Side bar apps:** Discord, Spotify, WhatsApp, Deezer, YouTube Music, Telegram… or any site.
 - **Profiles** (personal, school, games…), each completely separate.
