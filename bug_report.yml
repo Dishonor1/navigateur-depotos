@@ -1,0 +1,41 @@
+name: Bug / Problème
+description: Something doesn't work · Quelque chose ne marche pas
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! You can write in English or French. · Merci ! Tu peux écrire en français ou en anglais.
+        **Security problem? Don't post it here**, see SECURITY.md. · **Faille de sécurité ? Ne la mets pas ici**, voir SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Browser version · Version du navigateur
+      description: Menu → Settings → updates · Menu → Réglages → mises à jour
+      placeholder: "2.0.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["Windows 11", "Windows 10"]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? · Qu'est-ce qui s'est passé ?
+      description: What you did, what you expected, what you got. · Ce que tu as fait, ce que tu attendais, ce qui est arrivé.
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Website (if any) · Site concerné (s'il y en a un)
+      placeholder: "https://..."
+  - type: textarea
+    id: log
+    attributes:
+      label: journal.txt / screenshot · capture
+      description: Windows + R → %LOCALAPPDATA%\DepotOS\Navigateur → drag journal.txt here · glisse journal.txt ici

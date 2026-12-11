@@ -1,0 +1,11 @@
+name: Idea / Idée
+description: Suggest something new · Propose une nouveauté
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea · Ton idée
+      description: What would you like the browser to do, and why? · Qu'est-ce que tu aimerais que le navigateur fasse, et pourquoi ?
+    validations:
+      required: true
